@@ -6,7 +6,6 @@
 #include "GameFramework/HUD.h"
 #include "SampleHUD.generated.h"
 
-/** 今の状態と、自動プレイの始め方を画面に出す。 */
 UCLASS()
 class AUTOPLAYSAMPLE_API ASampleHUD : public AHUD
 {

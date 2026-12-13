@@ -32,7 +32,6 @@ public:
 	virtual void SetupPlayerInputComponent(UInputComponent* PlayerInputComponent) override;
 	//~ End APawn Interface
 
-	/** 今ジャンプに割り当てられているキー。 */
 	TArray<FKey> GetJumpKeys() const;
 
 private:

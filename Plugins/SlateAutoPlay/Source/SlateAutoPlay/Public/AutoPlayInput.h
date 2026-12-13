@@ -36,7 +36,6 @@ public:
 	/** プロジェクト設定の Actions にある名前で、キーを短く押す。 */
 	void PressAction(FName ActionName);
 
-	/** キーを短く押す。 */
 	void PressKey(const FKey& Key);
 
 	void ReleaseAll();
@@ -45,7 +44,6 @@ public:
 
 	bool IsKeyHeld(const FKey& Key) const { return InputSender.IsKeyHeld(Key); }
 
-	/** 最後に PressKey か PressAction を呼んだ時刻。 */
 	double GetLastPressTime() const { return LastPressTime; }
 
 private:

@@ -14,7 +14,6 @@ class UStaticMesh;
 UENUM()
 enum class ESampleState : uint8
 {
-	/** 円の外にいる。 */
 	MoveToGoal,
 
 	/** 円の中で、緑になるのを待っている。 */
@@ -83,7 +82,6 @@ private:
 	int32 Round = 1;
 	FVector GoalLocation = FVector::ZeroVector;
 
-	/** 円の中にいる時間（秒）。 */
 	float TimeInGoal = 0.0f;
 
 	/** 円が緑になってからジャンプしたか。着地したら次へ進む。 */

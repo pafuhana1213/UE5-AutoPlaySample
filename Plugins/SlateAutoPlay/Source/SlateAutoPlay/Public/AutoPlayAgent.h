@@ -10,7 +10,7 @@ class APawn;
 class FAutoPlayInput;
 class UAutoPlaySubsystem;
 
-/** 自動プレイの結果。名前がそのままログの Result= に出る。 */
+/** 名前がそのままログの Result= に出る。 */
 UENUM()
 enum class EAutoPlayResult : uint8
 {

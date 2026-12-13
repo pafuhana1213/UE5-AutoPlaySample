@@ -27,13 +27,8 @@ struct FAutoPlayStep
 	int32 LineNumber = 0;
 	FString SourceText;
 
-	/** MoveTo: 目標の座標。 */
 	FVector TargetLocation = FVector::ZeroVector;
-
-	/** Press: 押すキー。 */
 	FKey Key;
-
-	/** Expect: 待つ状態の名前。 */
 	FString ExpectedState;
 
 	/** Wait: 待つ秒数。Expect: 制限時間。 */

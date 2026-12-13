@@ -10,7 +10,6 @@
 
 class UAutoPlayAgent;
 
-/** 自動プレイの入力に使う機器。 */
 UENUM()
 enum class EAutoPlayInputDevice : uint8
 {
@@ -29,7 +28,6 @@ enum class EAutoPlayMoveSpace : uint8
 	ControlYaw,
 };
 
-/** アクションの名前と、それを実行するキーの対応。 */
 USTRUCT()
 struct SLATEAUTOPLAY_API FAutoPlayAction
 {
@@ -45,7 +43,6 @@ struct SLATEAUTOPLAY_API FAutoPlayAction
 	FKey KeyboardKey;
 };
 
-/** プロジェクト設定の「Auto Play」。 */
 UCLASS(Config = Game, DefaultConfig, meta = (DisplayName = "Auto Play"))
 class SLATEAUTOPLAY_API UAutoPlaySettings : public UDeveloperSettings
 {

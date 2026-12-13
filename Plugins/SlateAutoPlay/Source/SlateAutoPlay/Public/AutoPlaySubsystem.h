@@ -11,7 +11,6 @@
 class APawn;
 class FAutoPlayScenarioRunner;
 
-/** 自動プレイの遊ばせ方。 */
 UENUM()
 enum class EAutoPlayMode : uint8
 {
@@ -22,7 +21,6 @@ enum class EAutoPlayMode : uint8
 	Steps,
 };
 
-/** AutoPlay.Start の引数。 */
 struct FAutoPlayStartParams
 {
 	EAutoPlayMode Mode = EAutoPlayMode::Rules;
@@ -31,10 +29,7 @@ struct FAutoPlayStartParams
 	/** 手順方式で使う、Content/Scenarios のファイル名（拡張子なし）。 */
 	FString ScenarioName;
 
-	/** 全体の制限時間（秒）。 */
 	float TimeoutSeconds = 60.0f;
-
-	/** 終わったらゲームを閉じるか。 */
 	bool bQuitWhenFinished = false;
 };
 
@@ -66,7 +61,6 @@ public:
 	/** 結果をログに出して終わる。LineNumber は、手順方式で失敗した行。 */
 	void Finish(EAutoPlayResult Result, const FString& Reason = TEXT("None"), int32 LineNumber = 0);
 
-	/** その瞬間の状況を、1 行のログに出す。 */
 	void LogSituation(const FString& Cause);
 
 protected:
