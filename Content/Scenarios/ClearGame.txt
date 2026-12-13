@@ -1,0 +1,22 @@
+# MoveTo X Y: 座標へ移動する
+# Wait 秒: 指定した秒数だけ待つ
+# Press Jump: ジャンプを短く押す
+# Expect 状態名 秒: 指定時間内に状態を確かめる
+MoveTo -300 -200
+Expect Wait 1
+Wait 1.2
+Expect Jump 1
+Press Jump
+Expect MoveToGoal 3
+MoveTo 300 -200
+Expect Wait 1
+Wait 1.2
+Expect Jump 1
+Press Jump
+Expect MoveToGoal 3
+MoveTo 300 300
+Expect Wait 1
+Wait 1.2
+Expect Jump 1
+Press Jump
+Expect Clear 3

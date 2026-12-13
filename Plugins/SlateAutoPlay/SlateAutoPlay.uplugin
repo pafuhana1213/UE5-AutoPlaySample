@@ -1,0 +1,20 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Slate Auto Play",
+	"Description": "Plays a game automatically by sending input directly to Slate.",
+	"Category": "Automation",
+	"CreatedBy": "pafuhana1213",
+	"CanContainContent": false,
+	"Modules": [
+		{
+			"Name": "SlateAutoPlay",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"TargetConfigurationDenyList": [
+				"Shipping"
+			]
+		}
+	]
+}

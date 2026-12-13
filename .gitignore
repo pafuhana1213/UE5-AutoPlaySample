@@ -1,0 +1,11 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Packages/
+.vs/
+*.sln
+Build/
+*.slnx
+.idea/
+Content/Developers/
